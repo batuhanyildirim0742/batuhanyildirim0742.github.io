@@ -2,6 +2,8 @@ BATUHAN YILDIRIM - PORTFOLIO WEBSITE
 
 Dosyalar:
 - index.html
+- resume.html
+- privacy-policy.html
 - styles.css
 - script.js
 - assets/profile.jpg
